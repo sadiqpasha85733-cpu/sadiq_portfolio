@@ -1,0 +1,46 @@
+bodyl{
+    padding:0;
+    margin:0;
+}
+ul li{
+    display:inline-block;
+    padding:10px;
+}
+ul{
+
+    list-style-type:none;
+    background-color: black;
+    color:white;
+}
+ul li:hover{
+    color:green;
+}
+/*now apply dropdown properties*/
+.dropdown{
+    display: none;/*ab sb sec gayab ho jaya ga*/
+}
+/*ya pr hover effect lga deiya hai jb cursor lake jaya tbhi change aya */
+ ul li:hover .dropdown{
+    position:absolute;
+    display: block;
+    margin-left:-0.29cm;/*-ve esliye hai kyuke apposite side mai jana hain */
+    margin-top:0.27cm;
+}
+.dropdown ul{
+    padding:0;
+    margin:0px
+}
+.dropdown ul li{
+    display: block;
+}
+/* for 2nd dropdown02 how to impliment*/
+.dropdown02{
+    display:none;
+
+}
+.dropdown ul li:hover .dropdown02{
+    display: block;
+    position: absolute;
+    margin-left:72px;
+    margin-bottom: 16px;
+}

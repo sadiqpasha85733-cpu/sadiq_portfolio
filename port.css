@@ -1,0 +1,251 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: 0;
+}
+#sadiq {
+   background-color: #1e1e1e;
+   font-family: sans-serif;
+   color: #a0a0a0;
+   line-height: 1.6;
+}
+.main-container {
+    display: grid;
+    max-width: 1200PX;
+    grid-template-columns: 350px 1fr;/* do box bna deiya hain phala ko 350px da deiya or bacha 1fr*/
+    gap:50px; /* en dono box ka bitch mai gap */
+    padding-top:40px;
+    margin:auto;./* dono box centre mai a jaya ga left or right sa same padding ho jaya ge */
+}
+.sidebar{
+    height:90vh;
+    background-color: #2a2a2a;
+    border:1px solid #3a3a3a;
+    border-radius: 16px;
+    padding:40px;
+    position:sticky;
+    top:40px;
+}
+.main-content{
+    height:;
+    background-color: #2a2a2a;
+    border:1px solid #3a3a3a;
+     border-radius: 16px;
+     padding:40px;
+}
+.profile img{
+    height:120px;
+    width:120px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+.profile h2{
+    font-size: 1.5rem;
+    font-weight: 700px;
+    margin-top: 20px;
+    color: #e0e0e0;
+}
+.profile p{
+    background-color: #1e1e1e;
+    color: #ffbf00;
+    border:1px solid #3a3a3a;
+    font-size:0.8rem;
+    border-radius: 8px;
+    display:inline-block;
+    margin-top:10px;
+}
+.profile{
+    text-align: center;
+}
+/* contact- information portion start*/
+.contact{
+    margin-top: 30px;
+    border-radius: 2px solid blue;/*boder ke line creat ho na ka baad solid black ho jaya */
+    padding-top:20px;
+}
+.label{
+    font-weight: 500;
+    font-size:0.8rem;
+    color:#a0a0a0;
+}
+.value{
+    color:#e0e0e0;
+    text-decoration: none;/* text ka nicha sa underline hat jaya soo*/
+
+}
+.email,.phone{
+    margin-bottom:15px;/* email or phone ka bitch mai gap a jaya soo*/
+}
+/*social-media*/
+.social-media{
+    margin-top: 30px;
+    border-radius: 2px solid blue;/*boder ke line creat ho na ka baad solid black ho jaya */
+    padding-top:20px;
+    text-align: center;
+}
+/*main-content*/
+/*navigation*/
+#navigation{
+    padding:30px 40px;
+     border-bottom:2px solid #3a3a3a;
+    margin-bottom:20px;
+    padding-bottom:20px;
+}
+nav{
+    display:flex;
+    justify-content: flex-end;
+    gap:20px;
+}
+nav a {
+    text-decoration: none;
+    font-weight: 500;
+    color:#a0a0a0;
+    transition:color 0.3s ease;
+   
+}
+.active,nav a:hover{
+    color:#ffbf00;
+}
+/*about-me*/
+.heading{
+    color:#a0a0a0;
+    font-size: 2rem;
+    margin-bottom:15px;
+}
+.line{
+    width:60px;
+    height:5px;
+    background-color: #ffbf00;
+    margin-bottom: 20px;
+}
+.content{
+    text-align: justify;
+}
+#about-me p{
+    color:#a0a0a0;
+}
+#about-me{
+    margin: ;
+}
+/*skill*/
+.grid-container{
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(120px, 1fr));
+gap:40px;
+}
+.item{
+    padding:20px;
+    border-radius: 10px;
+    border:2px solid #3a3a3a;
+    background-color: #1e1e1e;
+    text-align: center;
+    margin-top: 20px;
+    transition: transform 0.3sec ease , box-shadow 0.3 ease;/*cursor ko jb item ka uper lake jaya toh change dikha ga */
+}
+.item img{
+       height:48px;
+       width:48px;
+       color: #ffbf00;
+       margin-bottom: 15px;
+}
+.item h3{
+    font-size: 1rem;
+    font-weight: 500;
+}
+.item:hover{
+    transform:scale(1.1) ;/*yha pr vo change apply ho rha hain */
+    box-shadow: 0px 0px 10px 5px gray ;
+}
+/*education*/
+#education{
+    
+    margin-top: 20px;
+}
+
+.year{
+    font-size:0,9rem;
+    color:#a0a0a0;
+    margin-bottom: 5px;
+}
+.degree{
+    color:#e0e0e0;
+    font-size:500;
+    margin-bottom:5px;
+}
+.college{
+    font-style:italic;
+    color:#a0a0a0;
+    margin-bottom:10px;
+}
+.learning{
+    color:#a0a0a0;
+}
+.edfirst,.edsecond{
+    margin-bottom: 30px;
+    position:relative;
+    padding-left:25px;
+}
+.goal{
+    height:15px;
+    width:15px;
+    border:3px solid #ffbf00;
+    border-radius:50%;
+    position: absolute;/* ab ya apne position apna parent ka div sa change kraga */
+    top:5pxpx;
+    left:0px;
+}
+
+/*Portfolio*/
+.project-container{
+    display:grid;/*yha pr maine esko grid bna deiya reaponsive */
+    grid-template-columns: 1fr 1fr;/*grid 2/2 mai equally div kr deiya hain */
+    gap:25px;
+    margin-top:20px;
+}
+.project{
+    background-color: #1e1e1e;
+    border-radius:12px;
+    border:1px solid #3a3a3a;
+
+    overflow:hidden;
+    transition: transform 0.5s ease, box-shadow 0.5 sec ease;
+}
+.project:hover{
+    transform:translateY(-10px);/* es ke vjhe sa pic ko click krna sa move hoge y axis mai */
+}
+
+.project img{
+    height:180px;
+    width:100%;
+    object-fit: cover;/*cover tag dimision ko fit kr data hai 4 ro side sa */
+}
+.card{
+    padding:20px;
+}
+.card h3{
+    color:#e0e0e0;
+    margin-bottom:10px;
+}
+.card p{
+    color:#a0a0a0;
+    line-height:1.6px;
+    margin-bottom: 20px;
+}
+.card span{
+    background-color: rgba(255,191,0,0.1);
+    color:#ffbf00;
+    padding:4px 8px;
+    border-radius:5px;
+    font-size:0.75rem;
+    margin-right:5px;
+}
+/*responsive ness*/
+@media screen and(max-width:1200px){
+    .main-container{
+        grid-template-columns:1fr;
+        padding:20px;
+    }
+    .sidebar{
+        position:static;
+        height:auto;
+    }
